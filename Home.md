@@ -16,7 +16,7 @@ TEXT book of high school, Questons ==>
        https://www.youtube.com/watch?v=pOw66yuOmUo    <br>
        https://apod.nasa.gov/apod/ap141215.html    <br>
 
-      [Netton](https://en.wikipedia.org/wiki/Isaac_Newton#/media/File:GodfreyKneller-IsaacNewton-1689.jpg)
+       https://en.wikipedia.org/wiki/Isaac_Newton#/media/File:GodfreyKneller-IsaacNewton-1689.jpg
 
 
 
