@@ -1,4 +1,7 @@
 Welcome to the NewtonLaw-test-two-obj wiki! <br>
+TEXT book of hight school, Questons ==>
+
+
 (1) question 00001 : <br>
     if earth are "ROUND"  <br>
        between two obj , like earth and man . <br>
