@@ -1,5 +1,5 @@
 Welcome to the NewtonLaw-test-two-obj wiki! <br>
-TEXT book of hight school, Questons ==>
+TEXT book of high school, Questons ==>
 
 
 (1) question 00001 : <br>
