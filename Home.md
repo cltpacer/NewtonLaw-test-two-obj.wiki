@@ -7,8 +7,10 @@ Welcome to the NewtonLaw-test-two-obj wiki! <br>
      these two results, are the same ??? or not?? <br>
  <br>
 (2) question 00002 :  <br> <br>
-         real world, earth is not perfect "ROUND" !! like  "Peach" in text book of high school ??  <br>
-
+         real world, earth is not perfect "ROUND" !! <br>
+         like  "Peach" in text book of high school ??  <br> 
+       https://cn.depositphotos.com/3252926/stock-photo-miniature-real-earth.html  <br>  
+       https://www.youtube.com/watch?v=pOw66yuOmUo    <br>
 
 
 
